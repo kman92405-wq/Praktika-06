@@ -14,7 +14,7 @@ namespace ConsoleApp2
             string s = Console.ReadLine();
             double x = Convert.ToDouble(s);
             double f = 3 * Math.Sin(x + 2);
-
+            Console.WriteLine($"Для значения х = {x}, F = {f}.");
         }
     }
 }
